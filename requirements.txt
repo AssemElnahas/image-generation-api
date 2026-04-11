@@ -1,0 +1,6 @@
+streamlit
+huggingface_hub
+Pillow
+pyttsx3
+vosk==0.3.45
+
