@@ -38,6 +38,7 @@ st.markdown("""
     }
 
     .logo-container {
+        margin-left: 120px;
         margin: 25px 0 15px 0;
     }
 
